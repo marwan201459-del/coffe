@@ -62,6 +62,12 @@ summary{cursor:pointer;min-height:32px}form>label{flex:none}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}</style></head>
 <body>
+<script>window.__INDEX=3;(function(){function show(m){var b=document.getElementById('errbar');if(!b){b=document.createElement('div');b.id='errbar';b.style.cssText='position:fixed;top:0;left:0;right:0;z-index:99;background:#b42318;color:#fff;padding:10px 14px;font-size:14px;direction:rtl;white-space:pre-wrap';document.body.appendChild(b)}b.textContent=m}
+window.__showErr=show;
+window.addEventListener('error',function(e){var t=e.target;if(t&&t!==window&&t.nodeType){if(t.tagName==='SCRIPT'&&t.src&&!/xlsx/.test(t.src))show('تعذر تحميل ملف: '+t.src.split('/').pop().split('?')[0]+'\nتأكد من رفع كل الملفات إلى GitHub ومن اتصال الإنترنت.');return}if(!e.message)return;{show('حدث خطأ: '+(e.message||'')+'\nصوّر هذه الرسالة وأرسلها.')}},true);
+window.addEventListener('unhandledrejection',function(e){var r=e.reason;show('حدث خطأ: '+((r&&r.message)||r))});
+window.addEventListener('load',function(){setTimeout(function(){if(!window.__WEB_OK){show('ملف web.js في GitHub قديم أو ناقص.\nارفع web.js الجديد (الإصدار 3) فوق القديم ثم اضغط Ctrl+F5.')}},2500)})})()</script>
+<div id="boot" style="padding:24px;text-align:center;font-size:16px">جارٍ التحميل…</div>
 <div id="login" class="wrap" style="max-width:360px" hidden><form id="lf" class="card"><h1 id="ttl"></h1>
 <label id="lem">البريد<input id="em" type="email" autocomplete="username"></label>
 <label id="lpw">كلمة المرور<input id="pw" type="password" autocomplete="current-password"></label>
